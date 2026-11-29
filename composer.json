@@ -15,12 +15,6 @@
     ],
     "minimum-stability": "stable",
     "prefer-stable": true,
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/msstc4php/vo-base"
-        }
-    ],
     "require": {
         "php": ">=8.4",
         "codeigniter4/framework": "^4.7.4",

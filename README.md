@@ -16,18 +16,8 @@ Composer blocks by default) and `msstc4php/vo-base` ^1.4.
 
 ## Install
 
-Neither this package nor the core is on Packagist yet, so register both GitHub repositories:
-
-```json
-{
-    "repositories": [
-        { "type": "vcs", "url": "https://github.com/msstc4php/vo-base" },
-        { "type": "vcs", "url": "https://github.com/msstc4php/vo-base-codeigniter4" }
-    ],
-    "require": {
-        "msstc4php/vo-base-codeigniter4": "^1.0"
-    }
-}
+```bash
+composer require msstc4php/vo-base-codeigniter4:^1.0
 ```
 
 ## Entity casts
